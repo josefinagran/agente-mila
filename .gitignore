@@ -1,0 +1,16 @@
+config.py
+notion_cookies.json
+wa_cache.json
+registro_contactos.json
+wa_ultimo.png
+test_screen.png
+__pycache__/
+*.pyc
+credentials.json.json
+drive_key.json.json
+debug_result.json
+notion_debug.json
+notion_debug2.json
+notion_debug3.json
+lista_debug.json
+cookies_temp.sqlite
